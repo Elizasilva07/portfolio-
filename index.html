@@ -140,18 +140,22 @@
 
     <script>
         function enviarWhats(event) {
-            event.preventDefault()
+            event.preventDefault();
 
-            const nome = document.getElementById('nome').value;
-            const mensagem = document.getElementById('mensagem').value;
-            const telefone = '5591987617407'
-            const texto = `Olá! Me Chamo ${nome}, ${mensagem}`
-            const msgFormatada = encodeURIComponent(texto)
-            const url = `https://w.app/1hk4dw`
+            const nome = document.getElementById("nome").value;
+            const mensagem = document.getElementById("mensagem").value;
 
-            window.open(url, '_blank')
+            const texto = `Olá, Elizabete! Vim pelo seu portfólio.
 
+Meu nome é ${nome}.
+
+Mensagem: ${mensagem}`;
+
+            const url = `https://wa.me/5591987617407?text=${encodeURIComponent(texto)}`;
+
+            window.open(url, "_blank");
         }
+
 
     </script>
 
